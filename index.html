@@ -181,6 +181,8 @@ body.on-dark .nav{color:#ecebe3}
   .name{order:-1}
   .desc{grid-column:1/13;margin-bottom:6px;font-size:clamp(19px,5.5vw,28px);line-height:1.12}
   .since{grid-column:1/13;grid-row:2;margin-top:18px}
+  .since,.desc{position:relative;z-index:3}
+  .ghost{z-index:1}
   .ghost{width:92vw;top:auto;bottom:calc(98px + env(safe-area-inset-bottom));transform:translate(var(--mx,0px),var(--my,0px)) scale(.92)}
   .ready .ghost{transform:translate(var(--mx,0px),var(--my,0px)) scale(1)}
 }
